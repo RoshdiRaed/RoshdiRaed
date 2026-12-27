@@ -26,7 +26,6 @@ belief   : Every great project starts with a problem worth solving 💡
 <a href="https://github.com/RoshdiRaed/STONE"><img src="assets/stone.svg" width="49%" alt="stone"></a>
 <a href="https://mutamayiz.laravel.cloud"><img src="assets/mutamayiz.svg" width="49%" alt="mutamayiz"></a>
 <img src="assets/elibrary.svg" width="49%" alt="elibrary">
-<a href="https://highway.laravel.cloud"><img src="assets/highway.svg" width="49%" alt="highway"></a>
 
 <sub><a href="https://github.com/RoshdiRaed/mutamayiz-repo">Al-Mutamayiz source code</a></sub>
 
